@@ -61,7 +61,7 @@ Estimated capacity is calculated as `charge counter ÷ battery level`. Battery h
 
 ### Install
 
-1. Download `app-release.apk` from the latest successful run in the repository's **Actions** tab (artifact `EkranSuresi-apk`), or build it yourself (below).
+1. Download `EkranSuresi.apk` from the [Releases](https://github.com/JrSpatt/Pil-Bilgi/releases/latest) page, or build it yourself (below).
 2. Install the APK. Android may ask you to allow installs from unknown sources.
 3. Google Play Protect may warn about apps installed outside the Play Store or apps that use root. This is expected for self-distributed apps. Choose **More details → Install anyway**.
 4. Open the app and grant root access when your root manager asks.
